@@ -1,0 +1,137 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#fff;
+color:#333;
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:#fff;
+position:sticky;
+top:0;
+}
+
+.nav-links{
+display:flex;
+gap:20px;
+list-style:none;
+}
+
+.nav-links a{
+text-decoration:none;
+color:#333;
+}
+
+.hero{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:80px 8%;
+}
+
+.hero img{
+width:500px;
+border-radius:10px;
+}
+
+.cta-btn{
+padding:12px 25px;
+background:#2563eb;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+.stats,
+.feature-grid,
+.pricing-grid,
+.testimonial-grid{
+display:grid;
+gap:20px;
+padding:50px 8%;
+}
+
+.stats{
+grid-template-columns:repeat(4,1fr);
+}
+
+.feature-grid{
+grid-template-columns:repeat(3,1fr);
+}
+
+.pricing-grid{
+grid-template-columns:repeat(3,1fr);
+}
+
+.testimonial-grid{
+grid-template-columns:repeat(3,1fr);
+}
+
+.card,
+.price-card,
+.stat-card,
+.testimonial-card{
+padding:20px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,.1);
+text-align:center;
+}
+
+.recommended{
+border:3px solid #2563eb;
+}
+
+.features h2,
+.pricing h2,
+.testimonials h2,
+.contact h2,
+.blogs h2{
+text-align:center;
+margin-top:40px;
+}
+
+.contact{
+padding:50px 8%;
+}
+
+.contact form{
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+input,
+textarea{
+padding:12px;
+}
+
+footer{
+background:#111;
+color:white;
+padding:30px;
+text-align:center;
+}
+
+.dark{
+background:#111;
+color:white;
+}
+
+#topBtn{
+position:fixed;
+bottom:20px;
+right:20px;
+padding:10px;
+display:none;
+cursor:pointer;
+}
